@@ -1,1 +1,43 @@
 @import "tailwindcss";
+
+/**
+ * Tokens Tailwind v4 — sincronizados com docs/design-tokens.ts e docs/DESIGN.md
+ */
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, monospace;
+
+  --color-primary: #0a0a0a;
+  --color-on-primary: #ffffff;
+  --color-ink: #0a0a0a;
+  --color-canvas: #ffffff;
+  --color-surface: #f7f7f7;
+  --color-surface-soft: #fafafa;
+  --color-surface-code: #1c1c1e;
+  --color-hairline: #e5e5e5;
+  --color-hairline-soft: #ededed;
+  --color-charcoal: #1c1c1e;
+  --color-steel: #5a5a5c;
+  --color-stone: #888888;
+  --color-muted: #a8a8aa;
+  --color-brand-green: #00d4a4;
+  --color-brand-green-deep: #00b48a;
+  --color-brand-green-soft: #7cebcb;
+  --color-brand-tag: #3772cf;
+  --color-brand-warn: #c37d0d;
+  --color-brand-annotate: #1ba673;
+  --color-brand-error: #d45656;
+
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+}
+
+@layer base {
+  body {
+    @apply m-0 min-h-screen bg-surface font-sans text-ink antialiased;
+  }
+}

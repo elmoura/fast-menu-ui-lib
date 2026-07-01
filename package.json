@@ -1,7 +1,7 @@
 {
-  "name": "@bernz322/react-library-boilerplate",
+  "name": "@elmoura/fast-menu-ui",
   "author": "Jeffrey Bernadas",
-  "version": "0.0.6",
+  "version": "0.0.1",
   "description": "A boilerplate to get your very own React Component Library up and running using Rollup, Typescript, Jest, React Testing, Storybook",
   "license": "MIT",
   "main": "build/index.cjs.js",
@@ -28,8 +28,10 @@
   "sideEffects": false,
   "types": "build/typings/index.d.ts",
   "peerDependencies": {
+    "antd": ">=5",
     "react": ">=19",
-    "react-dom": ">=19"
+    "react-dom": ">=19",
+    "react-hook-form": ">=7"
   },
   "repository": {
     "type": "git",
@@ -43,6 +45,7 @@
     "@babel/preset-typescript": "^7.21.0",
     "@chromatic-com/storybook": "^3.2.5",
     "@eslint/js": "^9.13.0",
+    "@hookform/resolvers": "^5.4.0",
     "@rollup/plugin-babel": "^6.0.3",
     "@rollup/plugin-commonjs": "^28.0.1",
     "@rollup/plugin-image": "^3.0.2",
@@ -61,6 +64,7 @@
     "@types/jest": "^29.5.0",
     "@types/react": "^19.0.10",
     "@types/react-dom": "^19.0.4",
+    "antd": "^5.29.3",
     "autoprefixer": "^10.4.21",
     "babel-loader": "^10.0.0",
     "eslint": "^9.13.0",
@@ -75,6 +79,7 @@
     "react": "^19.0.0",
     "react-docgen-typescript-plugin": "^1.0.5",
     "react-dom": "^19.0.0",
+    "react-hook-form": "^7.80.0",
     "react-scripts": "^5.0.1",
     "rollup": "^4.24.2",
     "rollup-plugin-copy": "^3.5.0",
@@ -86,7 +91,8 @@
     "ts-jest": "^29.0.5",
     "typescript": "^5.0.2",
     "typescript-eslint": "^8.12.1",
-    "vite": "^6.2.1"
+    "vite": "^6.2.1",
+    "zod": "^4.4.3"
   },
   "dependencies": {
     "@babel/runtime": "^7.21.0",

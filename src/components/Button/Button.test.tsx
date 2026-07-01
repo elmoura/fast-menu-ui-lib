@@ -1,9 +1,10 @@
-import { render } from "@testing-library/react";
-import { Button } from "..";
+import { render, screen } from "@testing-library/react";
 
-describe("<Button />", () => {
-  it("should equal snapshot", () => {
-    const { baseElement } = render(<Button label="Button" />);
-    expect(baseElement).toMatchSnapshot();
+import { Button } from ".";
+
+describe("Button", () => {
+  it("renders children", () => {
+    render(<Button type="primary">Salvar</Button>);
+    expect(screen.getByRole("button", { name: "Salvar" })).toBeInTheDocument();
   });
 });

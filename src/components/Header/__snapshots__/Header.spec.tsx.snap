@@ -38,16 +38,20 @@ exports[`<Header /> should equal snapshot 1`] = `
         </div>
         <div>
           <button
-            class="storybook-button storybook-button--small storybook-button--secondary"
+            class="ant-btn css-dev-only-do-not-override-mncuj7 ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-sm font-semibold "
             type="button"
           >
-            Log in
+            <span>
+              Log in
+            </span>
           </button>
           <button
-            class="storybook-button storybook-button--small storybook-button--primary"
+            class="ant-btn css-dev-only-do-not-override-mncuj7 ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-btn-sm font-semibold "
             type="button"
           >
-            Sign up
+            <span>
+              Sign up
+            </span>
           </button>
         </div>
       </div>
