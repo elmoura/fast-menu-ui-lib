@@ -1,4 +1,7 @@
-import { Select as AntdSelect, type SelectProps as AntdSelectProps } from "antd";
+import {
+  Select as AntdSelect,
+  type SelectProps as AntdSelectProps,
+} from "antd";
 import type { FunctionComponent } from "react";
 
 export type SelectOption = {

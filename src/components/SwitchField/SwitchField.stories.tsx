@@ -22,7 +22,11 @@ const SwitchFieldDemo = () => {
   const value = watch("isActive");
 
   return (
-    <Form layout="vertical" onFinish={handleSubmit(console.log)} className="w-80">
+    <Form
+      layout="vertical"
+      onFinish={handleSubmit(console.log)}
+      className="w-80"
+    >
       <SwitchField
         label="Produto ativo"
         controllerProps={{ control, name: "isActive" }}

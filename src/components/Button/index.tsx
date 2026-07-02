@@ -1,4 +1,7 @@
-import { Button as AntdButton, type ButtonProps as AntdButtonProps } from "antd";
+import {
+  Button as AntdButton,
+  type ButtonProps as AntdButtonProps,
+} from "antd";
 import type { FunctionComponent, ReactNode } from "react";
 
 export type ButtonProps = AntdButtonProps & {

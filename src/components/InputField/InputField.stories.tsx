@@ -20,7 +20,11 @@ const InputFieldDemo = () => {
   });
 
   return (
-    <Form layout="vertical" onFinish={handleSubmit(console.log)} className="w-80">
+    <Form
+      layout="vertical"
+      onFinish={handleSubmit(console.log)}
+      className="w-80"
+    >
       <InputField
         label="E-mail"
         placeholder="seu@email.com"

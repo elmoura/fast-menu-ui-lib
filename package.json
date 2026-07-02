@@ -1,9 +1,10 @@
 {
   "name": "@elmoura/fast-menu-ui",
-  "author": "Jeffrey Bernadas",
-  "version": "0.0.1",
+  "author": "Gabriel Moura",
+  "version": "1.0.0",
   "description": "A boilerplate to get your very own React Component Library up and running using Rollup, Typescript, Jest, React Testing, Storybook",
   "license": "MIT",
+  "type": "module",
   "main": "build/index.cjs.js",
   "module": "build/index.esm.js",
   "files": [
@@ -11,6 +12,15 @@
   ],
   "publishConfig": {
     "access": "public"
+  },
+  "exports": {
+    ".": {
+      "types": "./build/typings/index.d.ts",
+      "import": "./build/index.esm.js",
+      "require": "./build/index.cjs.js"
+    },
+    "./styles.css": "./dist/styles.css",
+    "./package.json": "./package.json"
   },
   "scripts": {
     "build": "rimraf ./dist && npm run build:js && npm run build:types",
@@ -28,7 +38,7 @@
   "sideEffects": false,
   "types": "build/typings/index.d.ts",
   "peerDependencies": {
-    "antd": ">=5",
+    "antd": ">=6",
     "react": ">=19",
     "react-dom": ">=19",
     "react-hook-form": ">=7"

@@ -6,15 +6,15 @@ Usamos React para construir e expor nossos componentes. Reaproveitamos, sempre q
 
 ```tsx
 // pages/settings/components/SettingsForm.tsx
-import { Form, Input, Button, Select, Switch, message } from 'antd';
-import { useForm, Controller } from 'react-hook-form';
-import { zodResolver } from '@hookform/resolvers/zod';
-import { z } from 'zod';
+import { Form, Input, Button, Select, Switch, message } from "antd";
+import { useForm, Controller } from "react-hook-form";
+import { zodResolver } from "@hookform/resolvers/zod";
+import { z } from "zod";
 
 const settingsSchema = z.object({
-  appName: z.string().min(3, 'Nome deve ter no mínimo 3 caracteres'),
-  theme: z.enum(['light', 'dark']),
-  language: z.enum(['pt-BR', 'en-US']),
+  appName: z.string().min(3, "Nome deve ter no mínimo 3 caracteres"),
+  theme: z.enum(["light", "dark"]),
+  language: z.enum(["pt-BR", "en-US"]),
   autoSave: z.boolean(),
 });
 
@@ -22,12 +22,16 @@ type SettingsFormData = z.infer<typeof settingsSchema>;
 
 export const SettingsForm = () => {
   const [messageApi, contextHolder] = message.useMessage();
-  
-  const { control, handleSubmit, formState: { errors } } = useForm<SettingsFormData>({
+
+  const {
+    control,
+    handleSubmit,
+    formState: { errors },
+  } = useForm<SettingsFormData>({
     resolver: zodResolver(settingsSchema),
     defaultValues: {
-      theme: 'light',
-      language: 'pt-BR',
+      theme: "light",
+      language: "pt-BR",
       autoSave: true,
     },
   });
@@ -35,10 +39,10 @@ export const SettingsForm = () => {
   const onSubmit = async (data: SettingsFormData) => {
     try {
       // Salvar configurações via IPC
-      await window.electronAPI.writeFile('settings.json', JSON.stringify(data));
-      messageApi.success('Configurações salvas com sucesso!');
+      await window.electronAPI.writeFile("settings.json", JSON.stringify(data));
+      messageApi.success("Configurações salvas com sucesso!");
     } catch (error) {
-      messageApi.error('Erro ao salvar configurações');
+      messageApi.error("Erro ao salvar configurações");
     }
   };
 
@@ -50,9 +54,9 @@ export const SettingsForm = () => {
           name="appName"
           control={control}
           render={({ field }) => (
-            <Form.Item 
-              label="Nome do App" 
-              validateStatus={errors.appName ? 'error' : ''}
+            <Form.Item
+              label="Nome do App"
+              validateStatus={errors.appName ? "error" : ""}
               help={errors.appName?.message}
             >
               <Input {...field} placeholder="Digite o nome do aplicativo" />
