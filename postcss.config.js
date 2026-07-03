@@ -1,3 +1,6 @@
-module.exports = {
-  plugins: [require("autoprefixer"), require("@tailwindcss/postcss")],
+export default {
+  plugins: {
+    autoprefixer: {},
+    "@tailwindcss/postcss": {},
+  },
 };
