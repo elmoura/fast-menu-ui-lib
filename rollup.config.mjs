@@ -18,7 +18,7 @@ export default {
     commonjs(),
     postcss({
       config: {
-        path: "./postcss.config.js",
+        path: "./postcss.config.cjs",
       },
       minimize: true,
       modules: false,
